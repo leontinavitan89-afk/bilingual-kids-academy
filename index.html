@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English German Kids Academy</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f8f9fc;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#4CAF50,#6bcf73);
+color:white;
+padding:20px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.lang-buttons button{
+padding:8px 15px;
+border:none;
+margin-left:5px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:white;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#ff9800;
+color:white;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feature{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+}
+
+.contact{
+text-align:center;
+background:white;
+padding:50px;
+border-radius:12px;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">English German Kids Academy</div>
+
+<div class="lang-buttons">
+<button onclick="setEnglish()">English</button>
+<button onclick="setGerman()">Deutsch</button>
+</div>
+</div>
+</header>
+
+<section class="hero">
+
+<h1 id="heroTitle">
+Learn English & German Through Fun!
+</h1>
+
+<p id="heroText">
+Worksheets, Busy Books, Coloring Pages and Educational Resources.
+</p>
+
+<a class="btn"
+href="https://payhip.com/childrendigitalworld"
+target="_blank"
+id="shopBtn">
+Shop Now
+</a>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title" id="productsTitle">
+Featured Products
+</h2>
+
+<div class="products">
+
+<div class="card">
+<h3 id="p1">English Worksheets</h3>
+<p id="p1d">
+Fun printable English activities.
+</p>
+</div>
+
+<div class="card">
+<h3 id="p2">German Worksheets</h3>
+<p id="p2d">
+Interactive German learning resources.
+</p>
+</div>
+
+<div class="card">
+<h3 id="p3">Math Worksheets</h3>
+<p id="p3d">
+Printable math exercises for kids.
+</p>
+</div>
+
+<div class="card">
+<h3 id="p4">Busy Books</h3>
+<p id="p4d">
+Hands-on learning activities.
+</p>
+</div>
+
+<div class="card">
+<h3 id="p5">Coloring Books</h3>
+<p id="p5d">
+Creative coloring fun.
+</p>
+</div>
+
+<div class="card">
+<h3 id="p6">Educational Ebooks</h3>
+<p id="p6d">
+Learn while having fun.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+
+<h2 class="section-title" id="whyTitle">
+Why Choose Us?
+</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>📚</h3>
+<p id="f1">High Quality Educational Resources</p>
+</div>
+
+<div class="feature">
+<h3>🎨</h3>
+<p id="f2">Fun & Engaging Activities</p>
+</div>
+
+<div class="feature">
+<h3>⚡</h3>
+<p id="f3">Instant Digital Download</p>
+</div>
+
+<div class="feature">
+<h3>❤️</h3>
+<p id="f4">Created for Kids</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="contact">
+
+<h2 id="contactTitle">Contact</h2>
+
+<p>Email:</p>
+
+<p>
+<strong>
+leontinavitan79@gmail.com
+</strong>
+</p>
+
+<br>
+
+<a class="btn"
+href="https://payhip.com/childrendigitalworld"
+target="_blank">
+Visit Store
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 English German Kids Academy
+</p>
+
+</footer>
+
+<script>
+
+function setEnglish(){
+
+document.getElementById("heroTitle").innerHTML =
+"Learn English & German Through Fun!";
+
+document.getElementById("heroText").innerHTML =
+"Worksheets, Busy Books, Coloring Pages and Educational Resources.";
+
+document.getElementById("shopBtn").innerHTML =
+"Shop Now";
+
+document.getElementById("productsTitle").innerHTML =
+"Featured Products";
+
+document.getElementById("p1").innerHTML =
+"English Worksheets";
+
+document.getElementById("p1d").innerHTML =
+"Fun printable English activities.";
+
+document.getElementById("p2").innerHTML =
+"German Worksheets";
+
+document.getElementById("p2d").innerHTML =
+"Interactive German learning resources.";
+
+document.getElementById("p3").innerHTML =
+"Math Worksheets";
+
+document.getElementById("p3d").innerHTML =
+"Printable math exercises for kids.";
+
+document.getElementById("p4").innerHTML =
+"Busy Books";
+
+document.getElementById("p4d").innerHTML =
+"Hands-on learning activities.";
+
+document.getElementById("p5").innerHTML =
+"Coloring Books";
+
+document.getElementById("p5d").innerHTML =
+"Creative coloring fun.";
+
+document.getElementById("p6").innerHTML =
+"Educational Ebooks";
+
+document.getElementById("p6d").innerHTML =
+"Learn while having fun.";
+
+document.getElementById("whyTitle").innerHTML =
+"Why Choose Us?";
+
+document.getElementById("f1").innerHTML =
+"High Quality Educational Resources";
+
+document.getElementById("f2").innerHTML =
+"Fun & Engaging Activities";
+
+document.getElementById("f3").innerHTML =
+"Instant Digital Download";
+
+document.getElementById("f4").innerHTML =
+"Created for Kids";
+
+document.getElementById("contactTitle").innerHTML =
+"Contact";
+}
+
+function setGerman(){
+
+document.getElementById("heroTitle").innerHTML =
+"Englisch & Deutsch spielerisch lernen!";
+
+document.getElementById("heroText").innerHTML =
+"Arbeitsblätter, Busy Books, Malbücher und Lernmaterialien.";
+
+document.getElementById("shopBtn").innerHTML =
+"Jetzt Kaufen";
+
+document.getElementById("productsTitle").innerHTML =
+"Beliebte Produkte";
+
+document.getElementById("p1").innerHTML =
+"Englisch Arbeitsblätter";
+
+document.getElementById("p1d").innerHTML =
+"Spielerische Englischübungen.";
+
+document.getElementById("p2").innerHTML =
+"Deutsch Arbeitsblätter";
+
+document.getElementById("p2d").innerHTML =
+"Interaktive Deutsch Lernmaterialien.";
+
+document.getElementById("p3").innerHTML =
+"Mathe Arbeitsblätter";
+
+document.getElementById("p3d").innerHTML =
+"Mathematik für Kinder.";
+
+document.getElementById("p4").innerHTML =
+"Busy Books";
+
+document.getElementById("p4d").innerHTML =
+"Praktische Lernaktivitäten.";
+
+document.getElementById("p5").innerHTML =
+"Malbücher";
+
+document.getElementById("p5d").innerHTML =
+"Kreativer Malspaß.";
+
+document.getElementById("p6").innerHTML =
+"Lern E-Books";
+
+document.getElementById("p6d").innerHTML =
+"Lernen mit Spaß.";
+
+document.getElementById("whyTitle").innerHTML =
+"Warum Uns Wählen?";
+
+document.getElementById("f1").innerHTML =
+"Hochwertige Lernmaterialien";
+
+document.getElementById("f2").innerHTML =
+"Spielerische Aktivitäten";
+
+document.getElementById("f3").innerHTML =
+"Sofortiger Download";
+
+document.getElementById("f4").innerHTML =
+"Für Kinder Entwickelt";
+
+document.getElementById("contactTitle").innerHTML =
+"Kontakt";
+}
+
+</script>
+
+</body>
+</html>
